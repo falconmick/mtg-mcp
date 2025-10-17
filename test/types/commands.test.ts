@@ -132,11 +132,6 @@ describe('Command Types', () => {
             return `Error: ${result.error}`
           case 'Unauthorized':
             return `Unauthorized: ${result.message}`
-          default: {
-            // TypeScript should ensure this is never reached
-            const _exhaustive: never = result
-            return _exhaustive
-          }
         }
       }
 
